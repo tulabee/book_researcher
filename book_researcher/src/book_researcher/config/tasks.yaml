@@ -1,0 +1,20 @@
+trending_topics_task:
+  description: >
+    Analyze trending book topics in {topic}. Use your knowledge to identify current popular themes.
+  expected_output: >
+    A brief report on trending topics in the specified genre.
+  agent: trending_books_agent
+
+top_novelists_task:
+  description: >
+    List top novelists in {topic} genre based on your knowledge.
+  expected_output: >
+    A list of leading authors in the genre with brief descriptions.
+  agent: top_novelists_agent
+
+genre_research_task:
+  description: >
+    Provide an analysis of {topic} genre including key characteristics and popular themes.
+  expected_output: >
+    A comprehensive analysis of the genre.
+  agent: genre_research_agent
